@@ -1,6 +1,6 @@
 # Locating-Bacterial-Flagellar-Motors-2025
 
-This is my code from the kaggle competition for locating bacterial motors in May 2025. 
+This is code produced by me and my partner Benjamin Appelman from the kaggle competition for locating bacterial motors in May 2025. 
 
 Feel free to copy or use as is.
 
